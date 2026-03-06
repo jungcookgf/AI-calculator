@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pink Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calc">
+    <p class="brand">calculator</p>
+    <div class="display-shell">
+      <input id="display" readonly value="0" />
+    </div>
+    <div class="keys">
+      <button data-action="clear" class="fn">C</button>
+      <button data-value="/" class="op">÷</button>
+      <button data-value="*" class="op">×</button>
+      <button data-value="-" class="op">−</button>
+
+      <button data-value="7" class="num">7</button>
+      <button data-value="8" class="num">8</button>
+      <button data-value="9" class="num">9</button>
+      <button data-value="+" class="op">+</button>
+
+      <button data-value="4" class="num">4</button>
+      <button data-value="5" class="num">5</button>
+      <button data-value="6" class="num">6</button>
+      <button data-action="equals" class="equals">=</button>
+
+      <button data-value="1" class="num">1</button>
+      <button data-value="2" class="num">2</button>
+      <button data-value="3" class="num">3</button>
+      <button data-value="." class="fn">.</button>
+
+      <button data-value="0" class="num zero">0</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
